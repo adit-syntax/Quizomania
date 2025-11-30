@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -80,3 +81,87 @@
     <script src="/static/script.js"></script>
 </body>
 </html>
+=======
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCQ Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>MCQ Generator</h1>
+            <p class="subtitle">Generate technical interview questions based on your criteria</p>
+            
+            <form id="mcq-form">
+                <div class="form-group">
+                    <label for="job_role">Job Role <span class="required">*</span></label>
+                    <input type="text" id="job_role" name="job_role" placeholder="e.g., Backend Developer" required>
+                    <span class="error-message" id="job_role-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="tech_stack">Tech Stack <span class="required">*</span></label>
+                    <input type="text" id="tech_stack" name="tech_stack" placeholder="e.g., Python, Flask, PostgreSQL" required>
+                    <span class="error-message" id="tech_stack-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="experience_level">Experience Level <span class="required">*</span></label>
+                    <select id="experience_level" name="experience_level" required>
+                        <option value="">Select experience level</option>
+                        <option value="Fresher">Fresher</option>
+                        <option value="Mid">Mid</option>
+                        <option value="Senior">Senior</option>
+                    </select>
+                    <span class="error-message" id="experience_level-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="num_questions">Number of Questions <span class="required">*</span></label>
+                    <input type="number" id="num_questions" name="num_questions" value="5" min="1" max="50" required>
+                    <span class="error-message" id="num_questions-error"></span>
+                </div>
+
+                <div class="form-section">
+                    <h3>Content Source (Optional)</h3>
+                    <p class="section-description">Provide a document or URL to generate questions from specific content</p>
+                    
+                    <div class="form-group">
+                        <label for="document_upload">Upload Document</label>
+                        <input type="file" id="document_upload" name="document_upload" accept=".txt,.pdf,.docx">
+                        <span class="file-info">Accepted formats: .txt, .pdf, .docx (max 10MB)</span>
+                        <span class="error-message" id="document_upload-error"></span>
+                    </div>
+
+                    <div class="divider">
+                        <span>OR</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="website_url">Website URL</label>
+                        <input type="url" id="website_url" name="website_url" placeholder="https://example.com/article">
+                        <span class="error-message" id="website_url-error"></span>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-primary">Generate Questions</button>
+            </form>
+        </div>
+
+        <div id="results-area" class="results-area" style="display: none;">
+            <h2>Generated Questions</h2>
+            <div id="questions-container"></div>
+            <button id="copy-btn" class="btn-secondary" style="display: none;">Copy All Questions</button>
+        </div>
+
+        <div id="message-area" class="message-area"></div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
+>>>>>>> master
